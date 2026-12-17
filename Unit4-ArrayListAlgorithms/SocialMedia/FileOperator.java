@@ -1,3 +1,4 @@
+package SocialMedia;
 // FileOperator
 // ___________________________
 //  - myFile : File 
@@ -12,7 +13,7 @@ public class FileOperator{
     private static File myFile;
     private static Scanner fileReader;
 
-    public ArrayList<String> getStringData(String filename){
+    public static ArrayList<String> getStringData(String filename){
         ArrayList<String> list = new ArrayList<>();
 
         try {
